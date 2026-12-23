@@ -117,7 +117,7 @@
     ]}}
   ];
   const companyProfiles = [
-    {en:{kicker:"AK GROUP · OCT 2025 — PRESENT",title:"Organizational Development Supervisor",projects:[0,1,2,3,4,5]},ar:{kicker:"مجموعة العقاد · أكتوبر 2025 — حتى الآن",title:"مشرف التطوير المؤسسي",projects:[0,1,2,3,4,5]}},
+    {en:{kicker:"AK GROUP · OCT 2025 — PRESENT",title:"OD & Total Rewards Supervisor",projects:[0,1,2,3,4,5]},ar:{kicker:"مجموعة العقاد · أكتوبر 2025 — حتى الآن",title:"مشرف التطوير المؤسسي والمزايا والتعويضات",projects:[0,1,2,3,4,5]}},
     {en:{kicker:"FATHALLA MARKETS · OCT 2019 — AUG 2024",title:"Recruitment, Organizational Development & Training",projects:[6,7,8]},ar:{kicker:"فتح الله ماركتس · أكتوبر 2019 — أغسطس 2024",title:"التوظيف والتطوير المؤسسي والتدريب",projects:[6,7,8]}},
     {en:{kicker:"ASH GROUP · OCT 2021 — PRESENT · PART-TIME",title:"HR Business Partner · Integrated HR & OD",projects:[9]},ar:{kicker:"مجموعة ASH · أكتوبر 2021 — حتى الآن · دوام جزئي",title:"شريك أعمال الموارد البشرية · أنظمة الموارد البشرية والتطوير المؤسسي",projects:[9]}},
     {en:{kicker:"MAHONEY · AUG 2024 — OCT 2025",title:"Organizational Development Specialist",groups:[["Organizational Development",["Experience across organizational development activities, including organizational structures, job descriptions, policies and process documentation, performance, competency, and talent initiatives."]]]},ar:{kicker:"ماهوني · أغسطس 2024 — أكتوبر 2025",title:"أخصائي التطوير المؤسسي",groups:[["التطوير المؤسسي",["خبرة في مجالات التطوير المؤسسي، بما يشمل الهياكل التنظيمية والأوصاف الوظيفية والسياسات وتوثيق العمليات والأداء والجدارات ومبادرات إدارة المواهب."]]]}}
